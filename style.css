@@ -1,0 +1,182 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f2f2f2;
+    color: #1f2937;
+    line-height: 1.6;
+    text-align: center; /* everything centered */
+}
+
+/* ===== WRAPPER ===== */
+.wrapper {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+/* ===== PROFILE IMAGE ===== */
+.image-section img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #6a25eb;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    margin: 0 auto 20px auto;
+    transition: transform 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease;
+}
+
+.image-section img:hover {
+    transform: scale(1.1) rotate(3deg);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+    border-color: #3b82f6;
+}
+
+/* ===== INTRO ===== */
+.intro .small-text {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #6b7280;
+}
+
+.intro h1 {
+    font-size: 36px;
+    color: #2563eb;
+    margin: 8px 0;
+}
+
+.intro h3 {
+    font-size: 20px;
+    color: #111827;
+    margin-bottom: 20px;
+}
+
+.intro-text {
+    font-size: 16px;
+    color: #4b5563;
+    max-width: 700px;
+    margin: 0 auto 0 auto;
+}
+
+/* ===== SECTIONS ===== */
+section {
+    margin-top: 40px;
+    padding: 30px 20px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+section h2 {
+    font-size: 24px;
+    color: #2563eb;
+    margin-bottom: 15px;
+    position: relative;
+}
+
+section h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: #2563eb;
+    margin: 6px auto 0 auto; /* center underline */
+}
+
+section p {
+    font-size: 16px;
+    margin-top: 12px;
+    color: #4b5563;
+}
+
+/* EXPERIENCE */
+.item h4 {
+    font-size: 18px;
+    margin-bottom: 5px;
+    color: #111827;
+}
+
+.item span {
+    font-size: 14px;
+    color: #6b7280;
+    display: block;
+}
+
+.item p {
+    font-size: 15px;
+}
+
+/* EDUCATION & SKILLS */
+ul {
+    list-style: none;
+    margin-top: 10px;
+    padding: 0;
+}
+
+ul li {
+    margin-bottom: 8px;
+    font-size: 15px;
+    color: #4b5563;
+}
+
+.skills {
+    margin-top: 15px;
+}
+
+.skills span {
+    display: inline-block;
+    background: #0c3386;
+    color: #fff;
+    padding: 6px 14px;
+    border-radius: 20px;
+    margin: 5px 5px 0 0;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.skills span:hover {
+    background: #3b82f6;
+    transform: translateY(-3px);
+}
+
+/* CONTACT */
+section a {
+    color: #2563eb;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+section a:hover {
+    text-decoration: underline;
+    color: #f6b53b;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .intro h1 {
+        font-size: 28px;
+    }
+
+    .intro h3 {
+        font-size: 16px;
+    }
+
+    .image-section img {
+        width: 150px;
+        height: 150px;
+    }
+}
+
+
+
+
+
+
+
